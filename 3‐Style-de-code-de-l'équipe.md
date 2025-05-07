@@ -1,0 +1,1 @@
+Définir les standards de code que nous avons utiliser pour coder notre application 
