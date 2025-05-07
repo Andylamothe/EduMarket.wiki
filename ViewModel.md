@@ -1,0 +1,1 @@
+Dans cette page on va expliquer comment on a fait nos view model et avec quoi
