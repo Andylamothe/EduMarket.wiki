@@ -1,0 +1,1 @@
+Qu'elle est la définition de Minimum Viable Product pour notre application
