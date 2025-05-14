@@ -7,9 +7,9 @@ Les noms de fichiers (et de packages, si applicable) doivent être écrits en **
 [Définition de camelCase](#définition-de-camelcase)
 
 Exemples :
-- serviceUtil
-- gestionUtilisateur
-- controleAcces
+- `serviceUtil`
+- `gestionUtilisateur`
+- `controleAcces`
 
 ## 2. Nommer les classes, interfaces et records
 
