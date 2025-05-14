@@ -1,11 +1,11 @@
-# Definition de completer
+# Définition de compléter
 
-Notre facon de determiner si une tache est terminer etais la suivante, il fallait que cette tache aille passer toutes les etapes de la verification. 
+Notre façon de déterminer si une tache est terminée était la suivante, il fallait que cette tache aille passer toutes les étapes de la vérification. 
 
-1. Verifier si le code respectait la charte du style de code que nous avons mis en place dans notre equipe. (Lien vers la page)
+1. Vérifier si le code respectait la charte du style de code que nous avons mis en place dans notre équipe. (Lien vers la page)
 
-2. Avant d'être mis dans la branche dev, il fallait que le code soit verifier, par tout le monde et que tout le monde puisse l'expliquer, car si un personne ne le comprennnais pas, il etait considerer trop compliquer ou inadequoit, cela vous voulais dire que le code ne respectais pas le principe du KISS (Keep It Simple and Stupid).
+2. Avant d'être mis dans la branche dev, il fallait que le code soit vérifier, par tout le monde et que tout le monde puisse l'expliquer, car, si une personne ne le comprenait pas, il était considéré trop compliquer ou inadequoit, cela vous voulait dire que le code ne respectait pas le principe du KISS (Keep It Simple and Stupid).
 
-3. Verifier si la tache respectais bien le document de conception (il se pouvait que la conception soit pas bonne, mais au moins que le produit finale respect les exigences de ce document)
+3. Vérifier si la tache respectait bien le document de conception (il se pouvait que la conception ne soit pas bonne, mais au moins que le produit final respecte les exigences de ce document)
 
-4. Verifer si les test manuels fonctionnait (smoke test), car nous n'avons pas eu le temps de faire des test unitaires pour faire des test automatiser
+4. Vérifier si les tests manuels fonctionnaient (smoke test), car nous n'avons pas eu le temps de faire des tests unitaires pour faire des tests automatisé
