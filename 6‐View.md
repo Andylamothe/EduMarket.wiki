@@ -1,1 +1,0 @@
-Dans cette page on va expliquer a quoi serve les view et avec qu'elle framework on les a utiliser
