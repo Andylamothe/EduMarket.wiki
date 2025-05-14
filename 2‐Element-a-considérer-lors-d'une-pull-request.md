@@ -1,19 +1,37 @@
-# Element a considérer lors d'une Pull Request
+# Éléments à considérer lors d'une Pull Request
 
-Pour determiner si la pull request étais accepter nous la determinions par ces critères.
+Pour déterminer si une pull request devait être acceptée, nous nous basions sur les critères suivants :
 
-## Condition pour accepter un pull request
+## Conditions d’acceptation d’une Pull Request
 
-### 1. Le code respect le style de code
-Le code remis dans la pull request devait respecter la charte du style de code (Lien vers la page)
+### 1. Respect du style de code  
+Le code soumis devait respecter la charte de style de l’équipe.  
+[Voir la charte de style](#) <!-- Remplace ce lien par l'URL réelle -->
 
-### 2. La personne ne modifiait pas plus de 5 fichier dans la pull request
-les fichiers binaires n'étais pas considérer comme des fichiers modfiiers, car au debut nous avions pas reussit à faire un bon gitignore pour evité de les envoyer
+---
 
-Nous acceptions 5 fichiers, car cela nous permettais de separer les taches plus facilements
+### 2. Limite de fichiers modifiés  
+La pull request ne devait pas modifier plus de **5 fichiers** (hors fichiers binaires).  
+Les fichiers binaires n’étaient pas pris en compte, car au début du projet, nous n’avions pas encore réussi à bien configurer le `.gitignore` pour les exclure.
 
-### 3. La personne laissait des commentaires pertinent dans le code pour facilité la relecture des autres personnes
-Cette condition n'étais pas obligatoire, mais elle devait etre faite avant la fin du projet
+Cette limite permettait de :
+- Mieux isoler les tâches
+- Faciliter les revues de code
 
-### 4. Minimum de personne qui revise les differentes pull request
-Pour qu'une pull request soit accepter il fallait qu'au moins deux personne de l'équipe aille vu et revisé le code avec la personne qui a fait la pull request. La majorité des reviews étais faite en appel discord pour facilité la communication entre nous, car nous argumention entre nous pour savoir si c'étais belle et bien la bonne facon
+---
+
+### 3. Commentaires dans le code  
+Même si cela n’était pas obligatoire immédiatement, il était attendu que des commentaires pertinents soient ajoutés dans le code pour aider à la relecture.  
+Cette étape devait être complétée avant la fin du projet.
+
+---
+
+### 4. Relecture par l’équipe  
+Pour qu’une pull request soit acceptée :
+- Au moins deux membres de l’équipe devaient l’avoir revue avec l’auteur.
+- Les revues étaient principalement faites en appel Discord, afin de :
+  - Faciliter la communication
+  - Argumenter collectivement
+  - S’assurer que les décisions prises étaient pertinentes
+
+---
