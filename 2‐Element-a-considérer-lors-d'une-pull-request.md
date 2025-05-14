@@ -6,7 +6,7 @@ Pour déterminer si une pull request devait être acceptée, nous nous basions s
 
 ### 1. Respect du style de code  
 Le code soumis devait respecter la charte de style de l’équipe.  
-[Voir la charte de style](3‐Style-de-code-de-l'équipe.md)
+[Voir la charte de style](3‐Style-de-code-de-l'équipe)
 
 ---
 
